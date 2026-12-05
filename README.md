@@ -10,6 +10,8 @@ A Connect IQ widget for Garmin fēnix watches that shows Vilnius air pollution f
 
 `PLAN.md` holds the original planning notes and decision history. This README describes the current state.
 
+<img width="200px" src="./imgs/1.png"> <img width="200px" src="./imgs/2.png"> <img width="200px" src="./imgs/3.png"> <img width="200px" src="./imgs/4.png">
+
 ---
 
 ## Using it
