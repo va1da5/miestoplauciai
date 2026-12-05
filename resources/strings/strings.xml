@@ -1,0 +1,31 @@
+<strings>
+    <string id="AppName">Miesto Plaučiai</string>
+    <string id="NoData">No data yet</string>
+    <string id="GlanceEmpty" scope="glance">Press START</string>
+    <string id="Loading">Updating…</string>
+    <string id="NoPhone">No phone</string>
+    <string id="ErrorFmt">Error $1$</string>
+    <string id="Stations">Stations</string>
+    <string id="Nearest">Nearest (auto)</string>
+    <string id="DecimalSep">.</string>
+    <string id="Band0" scope="glance">Good</string>
+    <string id="Band1" scope="glance">Fair</string>
+    <string id="Band2" scope="glance">Moderate</string>
+    <string id="Band3" scope="glance">Poor</string>
+    <string id="Band4" scope="glance">Very poor</string>
+    <string id="Band5" scope="glance">Extremely poor</string>
+    <string id="AgeMin" scope="glance">$1$ min</string>
+    <string id="AgeHour" scope="glance">$1$ h</string>
+    <string id="AgeDay" scope="glance">$1$ d</string>
+    <string id="Settings">Settings</string>
+    <string id="Station">Station</string>
+    <string id="SkipOffline">Skip offline stations</string>
+    <string id="MaxDistance">Nearest within</string>
+    <string id="Headline">Main value</string>
+    <string id="Refresh">Glance refresh</string>
+    <string id="Off">Off</string>
+    <string id="FallbackFmt">Fallback: $1$</string>
+    <string id="TimedOut">Timed out</string>
+    <string id="Trends">Particle trends</string>
+    <string id="Now">Now</string>
+</strings>

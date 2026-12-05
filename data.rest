@@ -1,0 +1,27 @@
+GET /atviras/rest/services/Aplinka/Oro_tarsa/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&f=json&orderByFields=last_seen+DESC HTTP/1.1
+Host: opencity.idvilnius.lt
+Accept: application/json
+Cache-Control: no-cache
+Origin: https://miestoplauciai.vilnius.lt
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:160.0) Gecko/20100101 Firefox/160.0
+
+
+###
+# Query individual stations
+GET /atviras/rest/services/Aplinka/Oro_tarsa/MapServer/0/query?where=OBJECTID%3D5&outFields=OBJECTID,name,last_seen,pm2_5,pm2_5_10minutes,pm2_5_30minutes,pm2_5_60minutes,pm2_5_6hours,pm2_5_24hours,pm10,pm1,humidity,temperature,&f=json&orderByFields=last_seen+DESC HTTP/1.1
+Host: opencity.idvilnius.lt
+Accept: application/json
+Cache-Control: no-cache
+Origin: https://miestoplauciai.vilnius.lt
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:160.0) Gecko/20100101 Firefox/160.0
+
+
+###
+# Query individual stations in GeoJSON
+GET /atviras/rest/services/Aplinka/Oro_tarsa/MapServer/0/query?where=OBJECTID%3D5&outFields=OBJECTID,name,last_seen,pm2_5,pm2_5_10minutes,pm2_5_30minutes,pm2_5_60minutes,pm2_5_6hours,pm2_5_24hours,pm10,pm1,humidity,temperature,&f=geojson&orderByFields=last_seen+DESC HTTP/1.1
+Host: opencity.idvilnius.lt
+Accept: application/json
+Cache-Control: no-cache
+Origin: https://miestoplauciai.vilnius.lt
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:160.0) Gecko/20100101 Firefox/160.0
+

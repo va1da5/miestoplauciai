@@ -1,0 +1,15 @@
+<svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+  <!-- Miesto Plaučiai ("City Lungs"): lungs with a city skyline.
+       Colours from the Fenix 64-colour MIP palette only, so the icon is not dithered. -->
+  <path d="M17.5 12 C16 10.5 13 10.5 10.5 12.5 C6.5 16 4 22 4 28 C4 33.5 7 36.5 11 36.5 C14.5 36.5 17.5 35 17.5 31.5 Z" fill="#55FFFF"/>
+  <path d="M22.5 12 C24 10.5 27 10.5 29.5 12.5 C33.5 16 36 22 36 28 C36 33.5 33 36.5 29 36.5 C25.5 36.5 22.5 35 22.5 31.5 Z" fill="#55FFFF"/>
+  <g fill="#00AAAA">
+    <rect x="6.5" y="29" width="3" height="8"/>
+    <rect x="10" y="25" width="3.2" height="12"/>
+    <rect x="13.8" y="30.5" width="3.7" height="6.5"/>
+    <rect x="22.5" y="27.5" width="3.7" height="9.5"/>
+    <rect x="26.8" y="24" width="3.2" height="13"/>
+    <rect x="30.5" y="29.5" width="3" height="7.5"/>
+  </g>
+  <path d="M20 3 V15.5 M20 15.5 L15.5 20 M20 15.5 L24.5 20" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+</svg>

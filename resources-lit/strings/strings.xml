@@ -1,0 +1,31 @@
+<strings>
+    <string id="AppName">Miesto Plaučiai</string>
+    <string id="NoData">Duomenų dar nėra</string>
+    <string id="GlanceEmpty" scope="glance">Spauskite START</string>
+    <string id="Loading">Atnaujinama…</string>
+    <string id="NoPhone">Nėra telefono</string>
+    <string id="ErrorFmt">Klaida $1$</string>
+    <string id="Stations">Stotys</string>
+    <string id="Nearest">Artimiausia (auto)</string>
+    <string id="DecimalSep">,</string>
+    <string id="Band0" scope="glance">Gera</string>
+    <string id="Band1" scope="glance">Pakankama</string>
+    <string id="Band2" scope="glance">Vidutinė</string>
+    <string id="Band3" scope="glance">Bloga</string>
+    <string id="Band4" scope="glance">Labai bloga</string>
+    <string id="Band5" scope="glance">Itin bloga</string>
+    <string id="AgeMin" scope="glance">$1$ min</string>
+    <string id="AgeHour" scope="glance">$1$ val.</string>
+    <string id="AgeDay" scope="glance">$1$ d.</string>
+    <string id="Settings">Nustatymai</string>
+    <string id="Station">Stotis</string>
+    <string id="SkipOffline">Praleisti neveikiančias</string>
+    <string id="MaxDistance">Artimiausia iki</string>
+    <string id="Headline">Pagrindinė reikšmė</string>
+    <string id="Refresh">Apžvalgos atnaujinimas</string>
+    <string id="Off">Išjungta</string>
+    <string id="FallbackFmt">Atsarginė: $1$</string>
+    <string id="TimedOut">Baigėsi laikas</string>
+    <string id="Trends">Dalelių tendencijos</string>
+    <string id="Now">Dabar</string>
+</strings>
