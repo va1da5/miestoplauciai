@@ -19,7 +19,7 @@ const TREND_BARS = 5;
 var trendCache as Array? = null;
 
 // One page per particle size; UP/DOWN move between them and past either end back to the main view.
-// One query (about 3.4 KB) serves all three pages.
+// One query (about 3.2 KB) serves all three pages.
 class TrendView extends WatchUi.View {
 
     private var _id;
@@ -85,18 +85,13 @@ class TrendView extends WatchUi.View {
         var eaqi = TREND_EAQI[_page];
         var maxV = eaqi == null ? 5.0 : (Eaqi.LIMITS[eaqi] as Array<Number>)[0].toFloat();
         for (var i = 0; i < values.size(); i++) {
-            if (isNum(values[i]) && values[i] > maxV) {
+            if (Ui.isNum(values[i]) && values[i] > maxV) {
                 maxV = values[i].toFloat();
             }
         }
 
-        var labels = [
-            WatchUi.loadResource(Rez.Strings.Now) as String,
-            Lang.format(WatchUi.loadResource(Rez.Strings.AgeMin) as String, [10]),
-            Lang.format(WatchUi.loadResource(Rez.Strings.AgeHour) as String, [1]),
-            Lang.format(WatchUi.loadResource(Rez.Strings.AgeHour) as String, [6]),
-            Lang.format(WatchUi.loadResource(Rez.Strings.AgeHour) as String, [24])
-        ];
+        // Short, language-neutral window labels: "10 min" / "24 val." overlap in a 37 px slot
+        var labels = [WatchUi.loadResource(Rez.Strings.Now) as String, "10m", "1h", "6h", "24h"];
         var left = w * 14 / 100;
         var slot = (w - 2 * left) / values.size();
         var barW = slot * 6 / 10;
@@ -106,7 +101,7 @@ class TrendView extends WatchUi.View {
             var x = left + i * slot + slot / 2;
             var v = values[i];
             var barH = 0;
-            if (isNum(v)) {
+            if (Ui.isNum(v)) {
                 barH = (v.toFloat() / maxV * (bottom - top)).toNumber();
                 var color = eaqi == null ? Graphics.COLOR_LT_GRAY : Ui.bandColor(Eaqi.level(eaqi, v));
                 dc.setColor(color, color);
@@ -120,13 +115,9 @@ class TrendView extends WatchUi.View {
         dc.drawLine(left, bottom, w - left, bottom);
     }
 
-    static function isNum(v) as Boolean {
-        return v instanceof Number || v instanceof Float || v instanceof Double || v instanceof Long;
-    }
-
     // One decimal below 10 so low readings stay distinguishable
     static function format(v) as String {
-        return isNum(v) ? v.format(v < 10 ? "%.1f" : "%.0f") : "--";
+        return Ui.isNum(v) ? v.format(v < 10 ? "%.1f" : "%.0f") : "--";
     }
 
     private function statusText() as String {

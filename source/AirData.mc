@@ -12,7 +12,7 @@ module AirData {
     const URL = "https://opencity.idvilnius.lt/atviras/rest/services/Aplinka/Oro_tarsa/MapServer/0/query";
 
     // Order defines the layout of each cached station row; keep in step with the enum below.
-    // Every row layout (see TREND_COMMON) starts with name, latitude, longitude, last_seen.
+    // Every row layout (see TREND_FIELDS) starts with name, latitude, longitude, last_seen.
     const FIELDS = [
         "name", "latitude", "longitude", "last_seen",
         "pm2_5_60minutes", "pm10_60minutes", "no2_ug_m3_60minutes", "o3_ug_m3_60minutes",
@@ -194,7 +194,7 @@ module AirData {
     }
 
     // Queries stations matching an ArcGIS where-clause, asking only for the given fields:
-    // all stations with FIELDS is about 12 KB; one station with SUMMARY_FIELDS about 1.3 KB,
+    // all stations with FIELDS is about 15 KB; one station with SUMMARY_FIELDS about 1.9 KB,
     // which is what the 32 KB background can afford.
     // Calls back with the response code and the rows parsed into `layout` (null unless code is 200).
     class Fetcher {

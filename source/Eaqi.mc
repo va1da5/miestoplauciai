@@ -18,7 +18,7 @@ module Eaqi {
 
     // Band of one value of POLLUTANTS[i]; null if the value is missing or malformed
     function level(i as Number, v) as Number? {
-        if (!(v instanceof Number || v instanceof Float || v instanceof Double || v instanceof Long)) {
+        if (!Ui.isNum(v)) {
             return null;
         }
         var limits = LIMITS[i] as Array<Number>;

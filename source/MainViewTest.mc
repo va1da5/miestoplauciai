@@ -16,6 +16,7 @@ function mainViewRenders(logger as Logger) as Boolean {
     Storage.setValue(AirData.KEY_STATIONS, [r]);
 
     var view = new MiestoPlauciaiApp().getInitialView()[0] as MainView;
+    view.onShow();
     view.onUpdate(testDc());
     new StationMenu();
     new SettingsMenu();

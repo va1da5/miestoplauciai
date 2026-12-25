@@ -27,7 +27,7 @@
 2. ✅ Fetch and parse the data. Cache it in `Application.Storage`. Handle errors: no phone, HTTP error, empty result.
 3. ✅ EAQI calculation (`source/Eaqi.mc`): revised 2024 EEA hourly bands (ETC HE 2024/17). Checked against Open-Meteo's table because the EEA site was down. Confirm against airindex.eea.europa.eu.
 4. ✅ Main view and glance, with colour bands and age.
-5. ✅ GPS position (last known, else a quick fix) → nearest station → station list (all stations, nearest first, with "Nearest (auto)" at the top).
+5. ✅ GPS position (last known at first, then a new fix on every open and return from the menus) → nearest station → station list (all stations, nearest first, with "Nearest (auto)" at the top).
 6. ✅ Lithuanian/English strings, including the decimal separator.
 7. ✅ Side-loaded to a fenix 7 (`bin/release/MiestoPlauciai-fenix7.prg` → `GARMIN/Apps`). Release builds: `monkeyc -r`. Tests pass on fenix7 and fenix6pro.
 8. ✅ Trend view: UP/DOWN cycle Main → PM2.5 → PM10 → PM1 → Main. Each page has 5 bars: now, 10 min, 1 h, 6 h, 24 h. One query (about 3.4 KB) serves all three pages and is reused for 2 min. START in the main view opens Settings, whose first item also opens the trends (for a fenix 6 with glances off, where UP/DOWN belong to the widget loop).

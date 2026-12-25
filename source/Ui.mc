@@ -50,9 +50,12 @@ module Ui {
         return seen == null || Time.now().value() - seen > 3600;
     }
 
+    function isNum(v) as Boolean {
+        return v instanceof Number || v instanceof Float || v instanceof Double || v instanceof Long;
+    }
+
     function num(v) as String {
-        return (v instanceof Number || v instanceof Float || v instanceof Double || v instanceof Long)
-            ? v.format("%.0f") : "--";
+        return isNum(v) ? v.format("%.0f") : "--";
     }
 
     // Cut text with an ellipsis so it fits in width pixels

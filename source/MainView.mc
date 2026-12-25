@@ -16,9 +16,12 @@ class MainView extends WatchUi.View {
         _fetcher = new AirData.Fetcher(method(:onFetched));
         _fetcher.start("1=1", AirData.FIELDS, AirData.FIELDS);
         Settings.scheduleRefresh(); // idempotent; registers the glance refresh after install
-        if (AirData.position() == null) {
-            Position.enableLocationEvents(Position.LOCATION_ONE_SHOT, method(:onPosition));
-        }
+    }
+
+    // Runs on open and on return from the menus. Always ask for a new fix: the last known
+    // position is kept indefinitely, so it is only good to show until the fix arrives.
+    function onShow() as Void {
+        Position.enableLocationEvents(Position.LOCATION_ONE_SHOT, method(:onPosition));
     }
 
     function onPosition(info as Position.Info) as Void {
